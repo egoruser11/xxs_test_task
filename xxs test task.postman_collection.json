@@ -1,0 +1,133 @@
+{
+	"info": {
+		"_postman_id": "478461e8-501f-43e5-ae39-63d36990c541",
+		"name": "xxs test task",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "40018986"
+	},
+	"item": [
+		{
+			"name": "show organization by id",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "show organizations by building id",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "show organizations by activitiy id with nesting",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "show organizations by activitiy id with nesting Copy",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"name\":\"\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "localhost:8877/api/organizations/by-name",
+					"host": [
+						"localhost"
+					],
+					"port": "8877",
+					"path": [
+						"api",
+						"organizations",
+						"by-name"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "show organizations in radius",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"longitude\": \"49.108891\",  \n    \"latitude\": \"55.796127\",\n    \"radius\": 5\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "localhost:8877/api/organizations/in-radius",
+					"host": [
+						"localhost"
+					],
+					"port": "8877",
+					"path": [
+						"api",
+						"organizations",
+						"in-radius"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "show organization in rectangle region",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"bbox\": {\n        \"north\": \"55.796127\",\n        \"south\": \"55.790000\", \n        \"west\": \"49.100000\",\n        \"east\": \"49.120000\"\n    }\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "localhost:8877/api/organizations/in-rectangle-region",
+					"host": [
+						"localhost"
+					],
+					"port": "8877",
+					"path": [
+						"api",
+						"organizations",
+						"in-rectangle-region"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
