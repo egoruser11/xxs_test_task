@@ -18,7 +18,7 @@ return new class extends Migration
             $table->string('house');
             $table->string('office')->nullable();
             $table->string('longitude');
-            $table->string('width');
+            $table->string('latitude');
             $table->timestamps();
         });
 

@@ -23,4 +23,18 @@ class Organization extends Model
     protected $casts = [
         'email_verified_at' => 'datetime',
     ];
+
+    public static function getIds(): array
+    {
+        return Organization::all()->pluck('id')->toArray();
+    }
+    public function activities()
+    {
+        return $this->belongsToMany(Activity::class, 'activity_organization');
+    }
+
+    public function buildings()
+    {
+        return $this->belongsToMany(Building::class, 'building_organization');
+    }
 }

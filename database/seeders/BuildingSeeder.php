@@ -2,6 +2,7 @@
 
 namespace Database\Seeders;
 
+use App\Models\Building;
 use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\DB;
 
@@ -19,7 +20,7 @@ class BuildingSeeder extends Seeder
                 'house' => '10',
                 'office' => '101',
                 'longitude' => '37.617634',
-                'width' => '55.755826',
+                'latitude' => '55.755826',
             ],
             [
                 'street' => 'Тверская',
@@ -27,7 +28,7 @@ class BuildingSeeder extends Seeder
                 'house' => '25',
                 'office' => '305',
                 'longitude' => '37.609466',
-                'width' => '55.760353',
+                'latitude' => '55.760353',
             ],
             [
                 'street' => 'Невский проспект',
@@ -35,7 +36,7 @@ class BuildingSeeder extends Seeder
                 'house' => '42',
                 'office' => null,
                 'longitude' => '30.335099',
-                'width' => '59.934280',
+                'latitude' => '59.934280',
             ],
             [
                 'street' => 'Свободы',
@@ -43,18 +44,18 @@ class BuildingSeeder extends Seeder
                 'house' => '15',
                 'office' => '201',
                 'longitude' => '60.597465',
-                'width' => '56.838011',
+                'latitude' => '56.838011',
             ],
             [
                 'street' => 'Баумана',
                 'city' => 'Казань',
                 'house' => '8',
-                'office' => '50',
+                'office' => null,
                 'longitude' => '49.108891',
-                'width' => '55.796127',
+                'latitude' => '55.796127',
             ]
         ];
 
-        DB::table('buildings')->insert($buildings);
+        Building::insert($buildings);
     }
 }

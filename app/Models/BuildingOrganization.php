@@ -15,4 +15,16 @@ class BuildingOrganization extends Model
         'building_id',
         'organization_id',
     ];
+    public function building()
+    {
+        return $this->belongsTo(Building::class);
+    }
+
+    /**
+     * Отношение к модели Organization
+     */
+    public function organization()
+    {
+        return $this->belongsTo(Organization::class);
+    }
 }

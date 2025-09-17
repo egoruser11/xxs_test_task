@@ -15,6 +15,7 @@ return new class extends Migration
             $table->id();
             $table->string('number');
             $table->foreignId('organization_id')->constrained('organizations')->onDelete('cascade');
+            $table->timestamps();
         });
 
     }
